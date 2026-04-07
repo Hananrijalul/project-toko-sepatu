@@ -1,0 +1,133 @@
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+* {
+  font-family: montserrat;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: all ease .2s;
+}
+
+
+/* Daftar akun */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1050px;
+  width: 100%;
+  gap: 150px;
+  padding: 20px;
+  margin-left: 170px;
+  margin-top: 20px;
+  padding-top: 5%;
+}
+
+.image-section {
+  flex: 1;
+  text-align: center;
+}
+
+.image-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+.caption {
+  margin-top: 20px;
+}
+
+.caption h4 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #222;
+}
+
+.caption p {
+  font-size: 14px;
+  color: #666;
+}
+
+.form-section {
+  flex: 1;
+  max-width: 400px;
+}
+
+.form-section h2 {
+  font-size: 24px;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.form-section p {
+  color: #444;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-section button {
+  width: 100%;
+  padding: 14px;
+  background-color: rgb(0, 0, 255);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-section button:hover {
+  background-color: rgb(4, 4, 136);
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-link p {
+  font-size: 14px;
+  color: #666;
+}
+
+.register-link a {
+  color: rgb(0, 0, 255);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}

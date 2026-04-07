@@ -1,0 +1,887 @@
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+}
+
+
+* {
+    font-family: montserrat;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: all ease .2s;
+
+}
+
+
+
+
+/* navbar */
+.navbar {
+    width: 100%;
+    background-color: rgb(253, 253, 253);
+    padding: 15px 7px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    position: fixed;
+    z-index: 99;
+}
+
+
+
+.navbar-bagian-1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 15px;
+}
+
+.navbar-bagian-1 nav a {
+    color: #101010;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 10px 14px;
+
+
+}
+
+.navbar-bagian-1 nav a:hover {
+    background-color: #dddcdc;
+    color: #fff;
+}
+
+.navbar-bagian-2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.logo {
+    width: 100px;
+    height: -10px;
+    margin: 0;
+}
+
+.menu-halaman {
+    display: flex;
+    gap: 25px;
+
+}
+
+.form {
+    width: 85%;
+    display: flex;
+    flex-direction: row-reverse;
+    border: 2px solid rgba(0, 0, 0, 0.322);
+    border-radius: 5px;
+    padding: 0;
+    align-items: center;
+}
+
+.search {
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 35px;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+}
+
+.button-search {
+    border: none;
+    outline: none;
+    width: 40px;
+    height: 35px;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+}
+
+.keranjang {
+    padding-left: 20px;
+    padding-right: 15px;
+}
+
+.akun {
+    padding-right: 30px;
+}
+
+.akun i {
+    font-size: 20px;
+    color: rgb(5, 5, 5);
+    font-weight: bolder;
+
+}
+
+.keranjang i {
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #2a5298;
+}
+
+.progress-bar {
+    height: 4px;
+    background: linear-gradient(90deg, #2a5298, #1e3c72, #2a5298, #1e3c72);
+    background-size: 40px 4px;
+    animation: progress 2s linear infinite;
+}
+
+@keyframes progress {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 40px 0;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: 6rem;
+}
+
+.address-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.address-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.address-icon {
+    color: #2a5298;
+    font-size: 18px;
+}
+
+.address-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2a5298;
+}
+
+.address-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.address-details {
+    flex: 1;
+}
+
+.address-name {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.address-text {
+    color: #666;
+    line-height: 1.4;
+}
+
+.change-btn {
+    background: none;
+    border: 1px solid #2a5298;
+    color: #2a5298;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.change-btn:hover {
+    background: #2a5298;
+    color: white;
+}
+
+.product-section {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.seller-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.seller-badge {
+    background: #2a5298;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.seller-name {
+    font-weight: 600;
+}
+
+.chat-link {
+    color: #2a5298;
+    text-decoration: none;
+    margin-left: auto;
+}
+
+.product-item {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.product-image {
+    width: 60px;
+    height: 60px;
+    background: #f0f0f0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.product-details {
+    flex: 1;
+}
+
+.product-name {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.product-variant {
+    color: #666;
+    font-size: 14px;
+}
+
+.product-price {
+    font-weight: 600;
+    color: #2a5298;
+}
+
+.product-quantity {
+    text-align: center;
+    width: 40px;
+}
+
+.product-subtotal {
+    font-weight: 600;
+    color: #2a5298;
+}
+
+.protection-section {
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.protection-checkbox {
+    margin-right: 10px;
+}
+
+.protection-info {
+    flex: 1;
+    font-size: 14px;
+}
+
+.protection-price {
+    font-weight: 600;
+    color: #2a5298;
+}
+
+.voucher-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.voucher-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.voucher-item:last-child {
+    border-bottom: none;
+}
+
+.voucher-icon {
+    color: #2a5298;
+    margin-right: 10px;
+}
+
+.voucher-info {
+    flex: 1;
+}
+
+.voucher-title {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.voucher-desc {
+    color: #666;
+    font-size: 14px;
+}
+
+.voucher-value {
+    color: #2a5298;
+    font-weight: 600;
+}
+
+.select-voucher {
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.message-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.message-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+    min-height: 60px;
+}
+
+.payment-section {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.payment-header {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.payment-methods {
+    padding: 20px;
+}
+
+.payment-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.payment-tab {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.payment-tab.active {
+    background: #2a5298;
+    color: white;
+    border-color: #2a5298;
+}
+
+.payment-tab:hover {
+    border-color: #2a5298;
+}
+
+.payment-options {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.payment-option {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    flex: 1;
+    min-width: 120px;
+    transition: all 0.3s;
+}
+
+.payment-option:hover {
+    border-color: #2a5298;
+    background: #f8f9ff;
+}
+
+.payment-option.selected {
+    border-color: #2a5298;
+    background: #2a5298;
+    color: white;
+}
+
+.summary-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 20px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.summary-total {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.summary-total .price {
+    color: #2a5298;
+    font-size: 20px;
+}
+
+.order-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+.order-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(42, 82, 152, 0.3);
+}
+
+
+
+.address-form {
+    margin-top: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #2a5298;
+    box-shadow: 0 0 0 2px rgba(42, 82, 152, 0.1);
+}
+
+.form-input::placeholder {
+    color: #999;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.cancel-btn {
+    background: white;
+    border: 1px solid #ddd;
+    color: #666;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.cancel-btn:hover {
+    border-color: #bbb;
+    background: #f9f9f9;
+}
+
+.save-btn {
+    background: #2a5298;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.save-btn:hover {
+    background: #1e3c72;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .payment-tabs {
+        flex-direction: column;
+    }
+
+    .payment-options {
+        flex-direction: column;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1d1d1d;
+    color: #fff;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+.footer-section h4 {
+
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #eaeaea;
+}
+
+.footer-section ul {
+
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.signup-form {
+    margin: 15px 0;
+    display: flex;
+}
+
+.signup-form input[type="email"] {
+    padding: 10px;
+    border: none;
+    flex: 1;
+    font-size: 14px;
+}
+
+.signup-form button {
+    background-color: #e52838;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.signup label a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.disclaimer {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.disclaimer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+
+/* === PERUBAHAN DIMULAI DI SINI: PENATAAN INVOICE YANG DIRAPIKAN === */
+
+.invoice-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 25px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.invoice-header-top {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.invoice-header-top h2 {
+    margin: 0 0 8px 0;
+    font-size: 2em;
+    font-weight: 700;
+    color: #1e3c72;
+}
+
+.invoice-header-top p {
+    margin: 0;
+    color: #555;
+    font-size: 1em;
+}
+
+.invoice-details-section {
+    margin-bottom: 30px;
+}
+
+.invoice-details-section h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e9e9e9;
+    font-weight: 600;
+}
+
+.invoice-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 0;
+    font-size: 1em;
+}
+
+.invoice-item .label {
+    font-weight: 500;
+    color: #666;
+    flex-basis: 35%;
+    padding-right: 15px;
+}
+
+.invoice-item .value {
+    font-weight: 500;
+    color: #222;
+    flex-basis: 65%;
+    text-align: right;
+}
+
+.invoice-item .value.address {
+    line-height: 1.6;
+    font-style: normal;
+}
+
+.invoice-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 2px dashed #1e3c72;
+}
+
+.invoice-total-row .label,
+.invoice-total-row .value {
+    font-weight: 700;
+    font-size: 1.5em;
+    color: #1e3c72;
+}
+
+/* === AKHIR DARI PERUBAHAN === */
+
+
+/* Gaya untuk 5 kotak Kode Pos */
+.kodepos-container {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.kodepos-box {
+    width: 45px;
+    height: 55px;
+    text-align: center;
+    font-size: 1.5em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Memperbesar gambar metode pembayaran */
+.payment-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90px;
+    /* Memberi ruang agar gambar tidak terpotong */
+}
+
+.payment-button img {
+    width: 130px;
+    /* Ukuran gambar diperbesar */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Menyamakan tampilan dropdown dengan input field lainnya */
+.input-group select.input-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 1em;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23666%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-13%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2013l128%20127.9c3.6%203.6%207.8%205.4%2013%205.4s9.4-1.8%2013-5.4L287%2095.2c3.6-3.6%205.4-7.8%205.4-13%200-5-1.8-9.4-5.4-13z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px top 50%;
+    background-size: .65em auto;
+}

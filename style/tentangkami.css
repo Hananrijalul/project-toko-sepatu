@@ -1,0 +1,125 @@
+.about-section {
+  padding: 60px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-section h1.judul {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+.about-section .sub-judul {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+}
+
+.vision-mission {
+  display: flex;
+  justify-content: space-around;
+  text-align: left;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.vision-mission div {
+  flex-basis: 45%;
+}
+
+.vision-mission h4 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.vision-mission ul {
+  list-style: none;
+  padding: 0;
+}
+
+.vision-mission ul li {
+  margin-bottom: 10px;
+  color: #555;
+  position: relative;
+  padding-left: 25px;
+}
+
+.vision-mission ul li::before {
+  content: '\f00c';
+
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  color: #28a745;
+  position: absolute;
+  left: 0;
+  top: 5px;
+}
+
+
+@media (max-width: 768px) {
+  .vision-mission {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .vision-mission div {
+    flex-basis: 100%;
+  }
+
+  .vision-mission ul li {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .vision-mission ul li::before {
+    display: none;
+
+  }
+}
+
+/* fitur */
+.fitur-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #e0e0e0;
+  padding: 30px 10px;
+  flex-wrap: wrap;
+  text-align: center;
+  /* margin-bottom: 50px; */
+}
+
+.fitur {
+  max-width: 180px;
+  margin: 10px;
+}
+
+.fitur img {
+  width: 40px;
+  margin-bottom: 10px;
+  opacity: 0.5;
+}
+
+.fitur h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.fitur p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #333;
+}

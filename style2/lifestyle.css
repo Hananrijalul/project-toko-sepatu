@@ -1,0 +1,504 @@
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+* {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: all ease .2s;
+}
+
+/* top bar */
+body {
+  background-color: #e6edf3;
+  justify-content: center;
+  margin: 0;
+}
+
+.top-bar {
+  background-color: #1e57a3;
+  height: 5px;
+}
+
+.info-bar {
+  background-color: #f1f5fb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+  font-size: 14px;
+}
+
+.center-message {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+}
+
+.right-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.right-menu img {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+.right-menu span {
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+  font-weight: normal;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.flag-select {
+  display: flex;
+  align-items: center;
+}
+
+
+/* navbar */
+.navbar {
+  width: 100%;
+  background-color: rgb(253, 253, 253);
+  padding: 15px 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  position: fixed;
+  z-index: 99;
+  top: 5.5%;
+  transition: top .4s ease;
+
+}
+
+
+.navbar.active {
+  top: 0;
+}
+
+
+.navbar-bagian-1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 15px;
+}
+
+.navbar-bagian-1 nav a {
+  color: #101010;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 10px 14px;
+
+
+}
+
+.navbar-bagian-1 nav a:hover {
+  background-color: #dddcdc;
+  color: #fff;
+}
+
+.navbar-bagian-2 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.logo {
+  width: 100px;
+  height: -10px;
+  margin: 0;
+}
+
+.menu-halaman {
+  display: flex;
+  gap: 25px;
+
+}
+
+.form {
+  width: 85%;
+  display: flex;
+  flex-direction: row-reverse;
+  border: 2px solid rgba(0, 0, 0, 0.322);
+  border-radius: 5px;
+  padding: 0;
+  align-items: center;
+  margin-right: 5%;
+}
+
+.search {
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 35px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+}
+
+.button-search {
+  border: none;
+  outline: none;
+  width: 40px;
+  height: 35px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+}
+
+.keranjang {
+  padding-left: 20px;
+  padding-right: 15px;
+}
+
+.akun {
+  padding-right: 30px;
+}
+
+.akun i {
+  font-size: 20px;
+  color: rgb(5, 5, 5);
+  font-weight: bolder;
+
+}
+
+.keranjang i {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  font-weight: bolder;
+
+}
+
+/* login */
+
+
+.user-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+
+}
+
+/* Tombol untuk Daftar dan Masuk */
+.nav-button {
+  padding: 8px 16px;
+  border: 1px solid #858484;
+  border-radius: 5px;
+  color: black;
+
+  font-weight: 600;
+  font-size: 14px;
+
+}
+
+.nav-button:hover {
+  background-color: #abb1bb;
+  text-decoration: none;
+}
+
+#logout-button {
+  font-size: 30px;
+  color: #333;
+  padding-right: 30px;
+
+}
+
+/* produk */
+.image-container {
+  margin-top: 65px;
+}
+
+.filter-btn button {
+  display: flex;
+  justify-content: center;
+  border: 1px solid #ccc;
+  border-radius: 0px;
+  background-color: white;
+  color: #26beff;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #ccc;
+  border-radius: 0px;
+  background-color: white;
+  color: #26beff;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn.active {
+  background-color: #4aabff;
+  color: #fff;
+  border-color: #bbb;
+}
+
+.filter-btn button:hover:not(.active) {
+  background-color: #f5f5f5;
+  border-color: #bbb;
+}
+
+.produk-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 2fr));
+  gap: 20px;
+  padding: 30px;
+  padding-bottom: 50px;
+  justify-content: center;
+  margin-top: 5px;
+  margin-bottom: -15px;
+}
+
+
+.card {
+  background-color: white;
+  border: 1px solid #d3d3d3;
+  border-radius: 5px;
+  width: 220px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.card .title {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.card .price {
+  text-align: right;
+  font-weight: bold;
+  color: #333;
+  font-size: 15px;
+}
+
+
+
+/* STYLING FOOTER BARU                 */
+
+
+.site-footer {
+  background-color: #1a1a1a;
+  color: #cccccc;
+  padding: 50px 0 0 0;
+  font-family: 'Montserrat', sans-serif;
+  padding-bottom: 3%;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  flex: 2;
+
+  min-width: 300px;
+}
+
+.footer-right {
+  flex: 1;
+
+  min-width: 300px;
+}
+
+.footer-logo {
+  width: 200px;
+  margin-bottom: 15px;
+  background-color: white;
+
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.footer-tagline {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  min-width: 150px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #ffffff;
+}
+
+.footer-column .social-icons a {
+  color: #cccccc;
+  font-size: 20px;
+  margin-right: 15px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column .social-icons a:hover {
+  color: #ffffff;
+}
+
+.footer-right h3 {
+  font-size: 16px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.map-container {
+  width: 100%;
+  height: 250px;
+
+  border-radius: 8px;
+  overflow: hidden;
+
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
+
+
+/* produk berdiskon */
+.card {
+  background-color: white;
+  border: 1px solid #d3d3d3;
+  border-radius: 5px;
+  width: 220px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  /* Tambahkan ini agar label diskon bisa diposisikan */
+  position: relative;
+  overflow: hidden; /* Untuk merapikan sudut label */
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.card .title {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* === GAYA BARU UNTUK DISKON & HARGA === */
+
+/* Label Diskon di Pojok */
+.card .discount-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #e74c3c; /* Warna merah untuk diskon */
+  color: white;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 3px;
+  z-index: 1; /* Memastikan label di atas gambar */
+}
+
+/* Wadah untuk menampung kedua harga */
+.card .price-container {
+  text-align: right;
+}
+
+/* Harga Asli (dicoret) */
+.card .original-price {
+  font-size: 12px;
+  color: #ca0101fa;
+  text-decoration: line-through; /* Efek coret */
+  margin-right: 8px;
+}
+
+/* Harga Setelah Diskon */
+.card .discounted-price {
+  font-weight: bold;
+  color: #333;
+  font-size: 15px;
+}

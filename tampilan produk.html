@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tampilan produk</title>
+  <link rel="stylesheet" href="style2/tampilan produk.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="info.js" defer></script>
+
+</head>
+
+<body>
+  <!-- top bar -->
+
+  <div class="info-bar">
+    <div class="center-message">JANGAN LEWATKAN DISKON HINGGA 30%</div>
+    <div class="right-menu">
+      <div class="flag-select">
+        <img src="aset/bendera top nav webp.webp" alt="IDN">
+        <span>IDN </span>
+      </div>
+    </div>
+  </div>
+  <!-- navbar -->
+  <div class="navbar">
+
+    <div class="navbar-bagian-1">
+      <img src="aset/logo.png" alt="Logo Toko" class="logo" />
+
+      <nav class="menu-halaman">
+        <a href="Home.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>Home</h1>
+        </a>
+        <a href="lifestyle.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>lifestyle</h1>
+        </a>
+        <a href="running.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>Running</h1>
+        </a>
+        <a href="about.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>About</h1>
+        </a>
+        <a href="history.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>history</h1>
+        </a>
+      </nav>
+    </div>
+
+    <div class="navbar-bagian-2">
+      <form action="" class="form">
+        <input type="text" placeholder="Cari produk" autofocus autocomplete="on" class="search">
+        <button type="submit" class="button-search">
+          <i class="fa-solid fa-magnifying-glass" style="color: rgb(168, 162, 162);"></i>
+        </button>
+      </form>
+
+      <div id="user-logged-in" class="user-controls">
+        <div class="keranjang">
+          <a href="keranjang.html" title="Keranjang">
+            <i class="fa-solid fa-cart-plus"></i>
+          </a>
+        </div>
+        <div class="akun">
+          <a href="profil.html" title="Profil Saya">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div id="user-logged-out" class="user-controls">
+        <a href="daftar.html" class="nav-button">Daftar</a>
+        <a href="masuk.html" class="nav-button">Masuk</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="image-section">
+      <img src="aset/RDB game low sneakers.png" alt="RDB game low sneakers">
+    </div>
+
+    <div class="info-section">
+      <p class="category">Shoes</p>
+      <h1 class="merek_sepatu">RDB game low sneakers</h1>
+      <p class="sku">0888-REEC0020278203T11H</p>
+      <p class="price">Rp 1.599.000,00</p>
+      <a href="#" class="shipping">Biaya pengiriman</a> dihitung saat checkout.
+
+      <div class="size-section">
+        <p>Size</p>
+        <div class="sizes">
+          <button>36</button>
+          <button>37</button>
+          <button>38</button>
+          <button>39</button>
+          <button>40</button>
+          <button>41</button>
+          <button>42</button>
+        </div>
+      </div>
+
+      <div class="color-section">
+        <p>Color</p>
+        <button class="color">Black</button>
+      </div>
+
+      <button class="add-to-cart" id="add-to-cart-btn">Tambahkan ke keranjang</button>
+
+    </div>
+  </div>
+ 
+  <script src=" js/tampilan produk.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lifestyle</title>
+  <link rel="stylesheet" href="style2/lifestyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="js/lifestyle.js" defer></script>
+  <script src="info.js" defer></script>
+</head>
+
+<body class="body2">
+  <!-- top bar -->
+
+  <div class="info-bar">
+    <div class="center-message">JANGAN LEWATKAN DISKON HINGGA 30%</div>
+    <div class="right-menu">
+      <div class="flag-select">
+        <img src="aset/bendera top nav webp.webp" alt="IDN">
+        <span>IDN </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- navbar -->
+  <div class="navbar">
+
+    <div class="navbar-bagian-1">
+      <img src="aset/logo.png" alt="Logo Toko" class="logo" />
+
+      <nav class="menu-halaman">
+        <a href="Home.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>Home</h1>
+        </a>
+        <a href="lifestyle.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>lifestyle</h1>
+        </a>
+        <a href="running.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>Running</h1>
+        </a>
+        <a href="about.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>About</h1>
+        </a>
+        <a href="history.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+          <h1>history</h1>
+        </a>
+      </nav>
+    </div>
+
+    <div class="navbar-bagian-2">
+      <form action="" class="form">
+        <input type="text" placeholder="Cari produk" autofocus autocomplete="on" class="search">
+        <button type="submit" class="button-search">
+          <i class="fa-solid fa-magnifying-glass" style="color: rgb(168, 162, 162);"></i>
+        </button>
+      </form>
+
+      <div id="user-logged-in" class="user-controls">
+        <div class="keranjang">
+          <a href="keranjang.html" title="Keranjang">
+            <i class="fa-solid fa-cart-plus"></i>
+          </a>
+        </div>
+        <div class="akun">
+          <a href="profil.html" title="Profil Saya">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div id="user-logged-out" class="user-controls">
+        <a href="daftar.html" class="nav-button">Daftar</a>
+        <a href="masuk.html" class="nav-button">Masuk</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!--special produk-->
+  <div class="image-container" style=" position: relative;">
+    <img src="aset/banner lifestyle.png" width="100%" height="100%" />
+  </div>
+
+  <div class="filter-btn">
+    <button data-filter="semua">Semua</button>
+    <button data-filter="pria">Pria</button>
+    <button data-filter="wanita">Wanita</button>
+    <button data-filter="anak">Anak</button>
+  </div>
+
+  <div class="produk-container">
+    <div class="card" data-category="pria" data-id="rebound-v6-low">
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/Rebound V6 Low Sneakers.png" alt="Rebound V6 Low Sneakers">
+        <hr>
+        <div class="title">Rebound V6 Low Sneakers</div>
+        <div class="price">RRp 1.099.000</div>
+      </a>
+    </div>
+
+    <!-- produk ber diskon -->
+    <div class="card" data-category="wanita" data-id="puma-x-harry-potter-easy">
+      <div class="discount-badge">30% OFF</div>
+
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/Sepatu PUMA-HOOPS-x-HARRY-POTTER hijau.avif" alt="PUMA x HARRY POTTER Easy ">
+        <hr>
+        <div class="title">PUMA x HARRY POTTER Easy </div>
+
+        <div class="price-container">
+          <span class="original-price">Rp 1.999.000</span>
+          <span class="discounted-price">Rp 1.349.250</span>
+        </div>
+      </a>
+    </div>
+    <!-- sampai sini -->
+
+    <div class="card" data-category="pria" data-id="rbd-game-low-sneakers">
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/RDB game low sneakers.png" alt="RBD Game Low Sneakers">
+        <hr>
+        <div class="title">RBD Game Low Sneakers</div>
+        <div class="price">Rp 1.299.000</div>
+      </a>
+    </div>
+
+    <!-- produk ber diskon -->
+    <div class="card" data-category="wanita" data-id="carina-3-women">
+      <div class="discount-badge">30% OFF</div>
+
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/carina.png" alt="New Balance Shoes">
+        <hr>
+        <div class="title">Carina 3.0 Sneakers Women</div>
+
+        <div class="price-container">
+          <span class="original-price">Rp799.000</span>
+          <span class="discounted-price">Rp 3449.250</span>
+        </div>
+      </a>
+    </div>
+    <!-- sampai sini -->
+
+
+    <div class="card" data-category="wanita" data-id="vs1-metallic-sneakers-unisex">
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/metalic.png" alt="V-S1 Metallic Sneakers Unisex">
+        <hr>
+        <div class="title">V-S1 Metallic Sneakers Unisex</div>
+        <div class="price">Rp 2.199.000</div>
+      </a>
+    </div>
+
+    <div class="card" data-category="wanita" data-id="inhale-essentials-sneakers">
+      <img src="aset/Inhale Essentials Sneakers.png" alt="Inhale Essentials Sneakers">
+      <hr>
+      <div class="title">Inhale Essentials Sneakers</div>
+      <div class="price">Rp 1.799.000</div>
+    </div>
+
+    <!-- produk ber diskon -->
+    <div class="card" data-category="pria" data-id="nike-air-force-1-retro">
+      <div class="discount-badge">30% OFF</div>
+
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/Nike Air Force 1 Retro.png" alt="Nike Air Force 1 Retro">
+        <hr>
+        <div class="title">Nike Air Force 1 Retro</div>
+
+        <div class="price-container">
+          <span class="original-price">Rp2.099.000</span>
+          <span class="discounted-price">Rp 1.709.250</span>
+        </div>
+      </a>
+    </div>
+    <!-- sampai sini -->
+
+
+    <div class="card" data-category="wanita" data-id="field-general-sp-x-union-ivory-and-light-orewood-brown">
+      <img src="aset/Field General SP x Union Ivory and Light Orewood Brown.png"
+        alt="Field General SP x Union Ivory and Light Orewood Brown">
+      <hr>
+      <div class="title">Field General SP</div>
+      <div class="price">Rp 1.909.000</div>
+    </div>
+
+    <div class="card" data-category="pria" data-id="puma-x-harry-potter">
+      <img src="aset/Sepatu PUMA x HARRY POTTER merah.avif" alt="Air Jordan 1 Retro High OG 'First in Flight'">
+      <hr>
+      <div class="title">PUMA x HARRY POTTER</div>
+      <div class="price">Rp 2.849.000</div>
+    </div>
+
+    <div class="card" data-category="wanita" data-id="nike-court-borough-low-recraft">
+      <img src="aset/nike court.png" alt="Nike Court Borough Low Recraft">
+      <hr>
+      <div class="title">Nike Court Borough Low Recraft</div>
+      <div class="price">Rp 799.000</div>
+    </div>
+
+    <div class="card" data-category="anak" data-id="air-jordan-3-retro-pure-money">
+      <a href="tampilan produk.html" class="product-link" style="text-decoration: none;">
+        <img src="aset/Air Jordan 3 Retro 'Pure Money'.png" alt="Air Jordan 3 Retro 'Pure Money'">
+        <hr>
+        <div class="title">Air Jordan 3 Retro 'Pure Money'</div>
+        <div class="price">Rp 2.229.000</div>
+      </a>
+    </div>
+
+    <div class="card" data-category="anak" data-id="jordan-1-low-rm">
+      <img src="aset/Jordan 1 Low RM.png" alt="Jordan 1 Low RM">
+      <hr>
+      <div class="title">Jordan 1 Low RM</div>
+      <div class="price">Rp 1.499.000</div>
+    </div>
+
+    <div class="card" data-category="anak" data-id="nike-air-force-1-mid-easyon">
+      <img src="aset/Nike Air Force 1 Mid EasyOn.png" alt="Nike Air Force 1 Mid EasyOn">
+      <hr>
+      <div class="title">Nike Air Force 1 Mid EasyOn</div>
+      <div class="price">Rp 1.449.000</div>
+    </div>
+
+    <div class="card" data-category="anak" data-id="nike-air-force-1-older-kids-boys">
+      <img src="aset/Nike Air Force 1 Older Kids' (Boys').png" alt="Nike Air Force 1 Older Kids' (Boys')">
+      <hr>
+      <div class="title">Nike Air Force 1 Older Kids'</div>
+      <div class="price">Rp 1.349.000</div>
+    </div>
+
+    <div class="card" data-category="anak" data-id="nike-blazer-mid-77">
+      <img src="aset/Nike Blazer Mid '77.png" alt="Nike Blazer Mid '77">
+      <hr>
+      <div class="title">Nike Blazer Mid '77</div>
+      <div class="price">Rp 1.898.000</div>
+    </div>
+
+  </div>
+
+
+  <!--footer-->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-left">
+        <img src="aset/logo.png" alt="Lapak Sikil Logo" class="footer-logo">
+        <p class="footer-tagline">Toko sepatu lari dan gaya hidup terpercaya di Indonesia.</p>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>Perusahaan</h4>
+            <ul>
+              <li><a href="tentang kami.html">Tentang Kami</a></li>
+              <li><a href="syarat dan ketentuan.html">Syarat & Ketentuan</a></li>
+              <li><a href="kebijakan privasi.html">Kebijakan Privasi</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Bantuan</h4>
+            <ul>
+              <li><a href="lacak kami.html">Lacak Pesanan</a></li>
+              <li><a href="https://wa.me/6288296539597?text=Halo,%20saya%20tertarik%20dengan%20produk%20Anda">Kontak
+                  Kami</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Ikuti Kami</h4>
+            <div class="social-icons">
+              <a href="https://www.instagram.com/hananrijalul_/" aria-label="Instagram"><i
+                  class="fab fa-instagram"></i></a>
+              <a href="https://www.instagram.com/hananrijalul_/" aria-label="Facebook"><i
+                  class="fab fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/hananrijalul_/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/hananrijalul_/" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h3>Lokasi Kami</h3>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.476717533355!2d106.82198331526685!3d-6.200339995510629!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e1a8a4f9cf%3A0x8035e350f4a4325c!2sGrand%20Indonesia!5e0!3m2!1sen!2sid!4v1657812299876!5m2!1sen!2sid"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+
+  </footer>
+
+
+
+</body>
+
+
+
+
+
+</html>

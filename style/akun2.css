@@ -1,0 +1,221 @@
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+* {
+  font-family: montserrat;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: all ease .2s;
+}
+
+/* navbar */
+.navbar {
+  width: 100%;
+  background-color: rgb(253, 253, 253);
+  padding: 15px 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+ 
+
+}
+
+
+.navbar.active{
+  top: 0;
+}
+
+.navbar-bagian-1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 15px;
+}
+
+.navbar-bagian-1 nav a {
+  color: #101010;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 10px 14px;
+
+
+}
+
+.navbar-bagian-1 nav a:hover {
+  background-color: #dddcdc;
+  color: #fff;
+}
+
+.navbar-bagian-2 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.logo {
+  width: 100px;
+  height: -10px;
+  margin: 0;
+}
+
+.menu-halaman {
+  display: flex;
+  gap: 25px;
+
+}
+
+.form {
+  width: 85%;
+  display: flex;
+  flex-direction: row-reverse;
+  border: 2px solid rgba(0, 0, 0, 0.322);
+  border-radius: 5px;
+  padding: 0;
+  align-items: center;
+}
+
+.search {
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 35px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+}
+
+.button-search {
+  border: none;
+  outline: none;
+  width: 40px;
+  height: 35px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+}
+
+.keranjang {
+  padding-left: 20px;
+  padding-right: 15px;
+}
+
+.keranjang i {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  font-weight: bolder;
+
+}
+
+.akun {
+  padding-right: 30px;
+}
+
+.akun i {
+  font-size: 20px;
+  color: rgb(5, 5, 5);
+  font-weight: bolder;
+
+}
+
+/*  Daftar akun */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1050px;
+  width: 100%;
+  gap: 150px;
+  padding: 20px;
+  margin-left: 170px;
+  margin-top: 20px;
+}
+
+.image-section {
+  flex: 1;
+  text-align: center;
+}
+
+.image-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+.caption {
+  margin-top: 20px;
+}
+
+.caption h4 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #222;
+}
+
+.caption p {
+  font-size: 14px;
+  color: #666;
+}
+
+.form-section {
+  flex: 1;
+  max-width: 400px;
+}
+
+.form-section h2 {
+  font-size: 24px;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.form-section p {
+  color: #444;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-section button {
+  width: 100%;
+  padding: 14px;
+  background-color: #007f44;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-section button:hover {
+  background-color: #006837;
+}

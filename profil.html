@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/profil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="logout.js" defer></script>
+</head>
+
+<body>
+
+
+    <!-- navbar -->
+    <div class="Navbar">
+
+        <div class="navbar-bagian-1">
+            <img src="aset/logo.png" alt="Logo Toko" class="logo" />
+
+            <nav class="menu-halaman">
+                <a href="Home.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1 class="teks-navbar">Home</h1>
+                </a>
+                <a href="lifestyle.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1 class="teks-navbar">lifestyle</h1>
+                </a>
+                <a href="running.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1 class="teks-navbar">Running</h1>
+                </a>
+                <a href="about.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1 class="teks-navbar">About</h1>
+                </a>
+                <a href="history.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1 class="teks-navbar">history</h1>
+                </a>
+            </nav>
+        </div>
+
+        <div class="navbar-bagian-2">
+            <form action="" class="formmm">
+                <input type="text" placeholder="Cari produk" autofocus autocomplete="on" class="search">
+                <button type="submit" class="button-search">
+                    <i class="fa-solid fa-magnifying-glass" style="color: rgb(168, 162, 162);"></i></button>
+            </form>
+
+            <div class="keranjang">
+                <a href="keranjang.html">
+                    <i class="fa-solid fa-cart-plus" alt="Ikon"></i>
+                </a>
+            </div> 
+
+            <div class="akun">
+                <a href="akun1.html">
+                    <i class="fa-solid fa-user" alt="Ikon"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- menu -->
+
+    <div class="settings-container">
+        <h2>Settings</h2>
+        <div class="tabs">
+            <button class="tab-button active" data-target="profile">Profile</button>
+            <button class="tab-button" data-target="akun">Akun</button>
+
+        </div>
+
+        <div class="profile-content">
+            <div id="profile" class="tab-pane active">
+                <div class="profile-pane">
+                    <div class="profile-left">
+                        <div class="profile-picture" onclick="document.getElementById('uploadFoto').click()">
+                            <img src="aset/WhatsApp Image 2025-07-01 at 00.41.45.jpeg" alt="Foto Profil"
+                                class="profile-img" id="previewFoto">
+                        </div>
+                        <input type="file" id="uploadFoto" accept="image/*" onchange="gantiFoto(this)"
+                            style="display: none;">
+                    </div>
+                    <div class="profile-right">
+                        <label>Nama<input type="text" placeholder="Nama Lengkap" id="profileNama"></label>
+                        <label>Gender
+                            <select>
+                                <option>Pilih Gender</option>
+                                <option>Laki-laki</option>
+                                <option>Perempuan</option>
+                            </select>
+                        </label>
+                        <label>Umur<input type="date"></label>
+
+                        <div class="update-button">
+                            <button type="button" onclick="alert('berhasil disimpan!')">Simpan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="akun" class="tab-pane">
+                <div class="account-info">
+                    <div class="field-group"><label>Email</label><input type="email" placeholder="email"
+                            id="accountEmail"></div>
+                    <div class="field-group"><label>Nomor</label><input type="text" placeholder="Nomor Telepon"></div>
+                    <div class="field-group"><label>Password</label><input type="password" placeholder="password"
+                            id="accountPassword"></div>
+                    <div class="update-button">
+                        <button type="button" onclick="alert('berhasil disimpan!')">Simpan</button>
+                        <button type="button" id="logout-button">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+
+
+
+
+</html>

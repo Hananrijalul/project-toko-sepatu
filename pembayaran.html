@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - Lapak Sikil</title>
+  <link rel="stylesheet" href="style/pembayaran.css">
+
+  <script src="pembayaran.js" defer></script>
+
+  <style>
+    .kodepos-container {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-start;
+    }
+
+    .kodepos-box {
+      width: 40px;
+      height: 50px;
+      text-align: center;
+      font-size: 1.4em;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .payment-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 90px;
+    }
+
+    .payment-button img {
+      width: 130px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .input-group select.input-field {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background-color: white;
+      font-size: 1em;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23666%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-13%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2013l128%20127.9c3.6%203.6%207.8%205.4%2013%205.4s9.4-1.8%2013-5.4L287%2095.2c3.6-3.6%205.4-7.8%205.4-13%200-5-1.8-9.4-5.4-13z%22%2F%3E%3C%2Fsvg%3E");
+      background-repeat: no-repeat;
+      background-position: right 15px top 50%;
+      background-size: .65em auto;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <aside class="order-summary">
+      <h2 class="summary-title">Ringkasan Pesanan</h2>
+      <div id="summary-product-list"></div>
+      <div class="cost-breakdown">
+        <div class="cost-row">
+          <span>Subtotal</span>
+          <span id="subtotal">Rp 0</span>
+        </div>
+        <div class="cost-row">
+          <span>Biaya Pengiriman</span>
+          <span id="shipping-cost">Rp 0</span>
+        </div>
+        <div class="cost-row total">
+          <span>Total</span>
+          <span id="total-cost">Rp 0</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="checkout-main">
+      <header class="main-header">Lapak Sikil Checkout</header>
+      <div class="progress-bar">
+        <div class="progress-step active" data-step="1">
+          <div class="step-icon">1</div>Informasi
+        </div>
+        <div class="progress-step" data-step="2">
+          <div class="step-icon">2</div>Pengiriman
+        </div>
+        <div class="progress-step" data-step="3">
+          <div class="step-icon">3</div>Pembayaran
+        </div>
+        <div class="progress-step" data-step="4">
+          <div class="step-icon">4</div>Invoice
+        </div>
+      </div>
+
+      <form id="checkout-form">
+        <section id="step-1" class="checkout-section active">
+          <h2 class="section-header">Informasi Kontak & Alamat</h2>
+          <div class="input-group"><label>Email</label><input type="email" id="email" class="input-field" required>
+          </div>
+          <div class="input-group"><label>Nama</label><input type="text" id="name" class="input-field" required></div>
+          <div class="input-group"><label>Alamat</label><input type="text" id="address" class="input-field"
+              placeholder="Nama jalan, nomor rumah, RT/RW" required></div>
+
+          <div class="input-group"><label>Provinsi</label>
+            <select id="provinsi" class="input-field" required>
+              <option value="Jawa Tengah" selected>Jawa Tengah</option>
+            </select>
+          </div>
+          <div class="input-group"><label>Kota/Kabupaten</label>
+            <select id="kota" class="input-field" required>
+              <option value="Boyolali" selected>Boyolali</option>
+            </select>
+          </div>
+          <div class="input-group"><label>Kecamatan</label>
+            <select id="kecamatan" class="input-field" required>
+              <option value="Banyudono" selected>Banyudono</option>
+            </select>
+          </div>
+          <div class="input-group"><label>Kelurahan/Desa</label>
+            <select id="kelurahan" class="input-field" required>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label>Kode Pos</label>
+            <div class="kodepos-container">
+              <input type="text" class="kodepos-box" maxlength="1" pattern="[0-9]" required>
+              <input type="text" class="kodepos-box" maxlength="1" pattern="[0-9]" required>
+              <input type="text" class="kodepos-box" maxlength="1" pattern="[0-9]" required>
+              <input type="text" class="kodepos-box" maxlength="1" pattern="[0-9]" required>
+              <input type="text" class="kodepos-box" maxlength="1" pattern="[0-9]" required>
+            </div>
+            <input type="hidden" id="kodepos">
+          </div>
+
+          <div class="action-buttons"><button type="button" class="btn btn-primary" data-next-step="2">Lanjut ke
+              Pengiriman</button></div>
+        </section>
+
+        <section id="step-2" class="checkout-section">
+          <h2 class="section-header">Pilih Metode Pengiriman</h2>
+          <div class="choice-grid">
+            <label class="choice-option"><input type="radio" name="shipping" value="18000" checked><span
+                class="choice-icon">🚚</span>
+              <div class="choice-details">
+                <div class="title">Reguler</div>
+                <div class="subtitle">2-4 hari</div>
+              </div><span class="choice-price">Rp 18.000</span>
+            </label>
+            <label class="choice-option"><input type="radio" name="shipping" value="35000"><span
+                class="choice-icon">🚀</span>
+              <div class="choice-details">
+                <div class="title">Express</div>
+                <div class="subtitle">1-2 hari</div>
+              </div><span class="choice-price">Rp 35.000</span>
+            </label>
+          </div>
+          <div class="action-buttons"><button type="button" class="btn btn-primary" data-next-step="3">Lanjut ke
+              Pembayaran</button></div>
+        </section>
+
+        <section id="step-3" class="checkout-section">
+          <h2 class="section-header">Pilih Metode Pembayaran</h2>
+          <div class="payment-methods">
+            <div class="payment-button" data-method="COD BAYAR DI TEMPAT"><img src="aset/cod.png"
+                alt="COD BAYAR DI TEMPAT"></div>
+            <div class="payment-button" data-method="BCA VA"><img src="aset/bca-removebg-preview.png" alt="BCA"></div>
+            <div class="payment-button" data-method="QRIS"><img src="aset/qris-removebg-preview.png" alt="QRIS"></div>
+          </div>
+          <input type="hidden" id="selected-payment-method">
+          <div class="action-buttons"><button type="button" class="btn btn-primary" id="proceed-to-invoice">Bayar
+              Sekarang</button></div>
+        </section>
+
+        <section id="step-4" class="checkout-section">
+          <div class="invoice-header-top">
+            <h2>Invoice Pembayaran</h2>
+            <p>Terima kasih telah berbelanja di <strong>Lapak Sikil</strong>!</p>
+          </div>
+          <div class="invoice-container">
+            <div class="invoice-details-section">
+              <h3>Detail Pelanggan</h3>
+              <div class="invoice-item">
+                <span class="label">Nama</span>
+                <span class="value" id="invoice-name">-</span>
+              </div>
+              <div class="invoice-item">
+                <span class="label">Email</span>
+                <span class="value" id="invoice-email">-</span>
+              </div>
+              <div class="invoice-item">
+                <span class="label">Alamat Pengiriman</span>
+                <span class="value address">
+                  <span id="invoice-address">-</span><br>
+                  <span id="invoice-kelurahan">-</span>, <span id="invoice-kecamatan">-</span><br>
+                  <span id="invoice-kota">-</span>, <span id="invoice-provinsi">-</span>, <span
+                    id="invoice-kodepos">-</span>
+                </span>
+              </div>
+            </div>
+            <div class="invoice-details-section">
+              <h3>Detail Pembayaran</h3>
+              <div class="invoice-item">
+                <span class="label">Metode Pembayaran</span>
+                <span class="value" id="invoice-payment">-</span>
+              </div>
+            </div>
+            <div class="invoice-total-row">
+              <span class="label">Total Pembayaran</span>
+              <span class="value" id="invoice-total">-</span>
+            </div>
+          </div>
+          <div class="action-buttons"><button type="button" class="btn btn-primary" onclick="window.print()">Cetak
+              Invoice</button></div>
+          <div class="action-buttons">
+            <a href="keranjang.html"><button type="button" class="btn btn-primary">Kembali ke Keranjang</button></a>
+          </div>
+        </section>
+      </form>
+    </main>
+  </div>
+</body>
+
+</html>

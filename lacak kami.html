@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/lacak kami.css">
+</head>
+
+<body>
+
+
+    <div class="container">
+        <h1>Lacak Pesanan Anda</h1>
+        <form class="tracking-form">
+            <input type="text" placeholder="Masukkan Nomor Pesanan atau Resi..." value="JP1234567890">
+            <button type="button">Lacak</button>
+        </form>
+
+        <h2>Detail Pelacakan</h2>
+
+        <div class="info-card">
+            <div>
+                <strong>Nomor Pesanan</strong>
+                <span>ID-2025-07-789</span>
+            </div>
+            <div>
+                <strong>Jasa Kirim & Resi</strong>
+                <span>JNE Express (JP1234567890)</span>
+            </div>
+            <div>
+                <strong>Estimasi Tiba</strong>
+                <span>10 - 12 Juli 2025</span>
+            </div>
+            <div>
+                <strong>Status Terkini</strong>
+                <span>Sedang Dalam Perjalanan</span>
+            </div>
+        </div>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+                <div class="progress-step active" data-title="Pesanan Diterima">✓</div>
+                <div class="progress-step active" data-title="Diproses">✓</div>
+                <div class="progress-step active" data-title="Dikirim">✓</div>
+                <div class="progress-step" data-title="Tiba"></div>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-time">09 Juli 2025, 14:30</p>
+                    <p class="timeline-status">Paket telah transit di hub sortir Jakarta</p>
+                    <p class="timeline-location">Jakarta, Indonesia</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-time">08 Juli 2025, 18:15</p>
+                    <p class="timeline-status">Paket telah diserahkan ke kurir</p>
+                    <p class="timeline-location">Bandung, Indonesia</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-time">08 Juli 2025, 09:00</p>
+                    <p class="timeline-status">Pesanan telah diproses oleh penjual</p>
+                    <p class="timeline-location">Gudang Penjual</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-time">07 Juli 2025, 20:45</p>
+                    <p class="timeline-status">Pesanan dibuat dan pembayaran dikonfirmasi</p>
+                    <p class="timeline-location">Website Kami</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>

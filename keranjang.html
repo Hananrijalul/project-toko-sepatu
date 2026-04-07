@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Belanja</title>
+    <link rel="stylesheet" href="style2/keranjang.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="js/keranjang.js" defer></script>
+   
+</head>
+
+<body>
+    <div class="info-bar">
+        <div class="center-message">JANGAN LEWATKAN DISKON HINGGA 30%</div>
+        <div class="right-menu">
+            <div class="flag-select">
+                <img src="aset/bendera top nav webp.webp" alt="IDN">
+                <span>IDN </span>
+            </div>
+        </div>
+    </div>
+    <div class="navbar">
+
+        <div class="navbar-bagian-1">
+            <img src="aset/logo.png" alt="Logo Toko" class="logo" />
+
+           <nav class="menu-halaman">
+                <a href="Home.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1>Home</h1>
+                </a>
+                <a href="lifestyle.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1>lifestyle</h1>
+                </a>
+                <a href="running.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1>Running</h1>
+                </a>
+                <a href="about.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1>About</h1>
+                </a>
+                <a href="history.html" style="color: rgb(0, 0, 0); text-decoration: none;">
+                    <h1>history</h1>
+                </a>
+            </nav>
+        </div>
+
+        <div class="navbar-bagian-2">
+            <form action="" class="form">
+                <input type="text" placeholder="Cari produk" autofocus autocomplete="on" class="search">
+                <button type="submit" class="button-search">
+                    <i class="fa-solid fa-magnifying-glass" style="color: rgb(168, 162, 162);"></i>
+                </button>
+            </form>
+
+            <div id="user-logged-in" class="user-controls">
+                <div class="keranjang">
+                    <a href="keranjang.html" title="Keranjang">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </a>
+                </div>
+                <div class="akun">
+                    <a href="profil.html" title="Profil Saya">
+                        <i class="fa-solid fa-user"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div id="user-logged-out" class="user-controls">
+                <a href="daftar.html" class="nav-button">Daftar</a>
+                <a href="masuk.html" class="nav-button">Masuk</a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <main class="cart-container">
+        <h1>Keranjang Belanja</h1>
+        <div class="cart">
+            <div class="cart-items">
+                <div class="cart-header">
+                    <input type="checkbox" id="select-all">
+                    <label for="select-all">Pilih Semua</label>
+                </div>
+            </div>
+            <div class="cart-summary">
+                <h2>Ringkasan Belanja</h2>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">Rp 0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Biaya Pengiriman</span>
+                    <span id="shipping-cost">Rp 20.000</span>
+                </div>
+                <hr>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="total-price">Rp 0</span>
+                </div>
+                <a href="pembayaran.html">
+                    <button class="checkout-btn">Checkout</button>
+                </a>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-left">
+                <img src="aset/logo.png" alt="Lapak Sikil Logo" class="footer-logo">
+                <p class="footer-tagline">Toko sepatu lari dan gaya hidup terpercaya di Indonesia.</p>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Perusahaan</h4>
+                        <ul>
+                            <li><a href="tentang kami.html">Tentang Kami</a></li>
+                            <li><a href="syarat dan ketentuan.html">Syarat & Ketentuan</a></li>
+                            <li><a href="kebijakan privasi.html">Kebijakan Privasi</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Bantuan</h4>
+                        <ul>
+                            <li><a href="lacak kami.html">Lacak Pesanan</a></li>
+                            <li><a
+                                    href="https://wa.me/6288296539597?text=Halo,%20saya%20tertarik%20dengan%20produk%20Anda">Kontak
+                                    Kami</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Ikuti Kami</h4>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/hananrijalul_/" aria-label="Instagram"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://www.instagram.com/hananrijalul_/" aria-label="Facebook"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/hananrijalul_/" aria-label="Twitter"><i
+                                    class="fab fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/hananrijalul_/" aria-label="TikTok"><i
+                                    class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-right">
+                <h3>Lokasi Kami</h3>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.476717533355!2d106.82198331526685!3d-6.200339995510629!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e1a8a4f9cf%3A0x8035e350f4a4325c!2sGrand%20Indonesia!5e0!3m2!1sen!2sid!4v1657812299876!5m2!1sen!2sid"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+
+    <script src="js/keranjang.js"></script>
+</body>
+
+</html>

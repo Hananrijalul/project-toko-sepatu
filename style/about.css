@@ -1,0 +1,453 @@
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+ :root {
+   --blue-light: #87CEEB;
+   --blue-deep: #00BFFF;
+   --blue-accent: #4682B4;
+   --text-dark: #333333;
+   --text-light: #FFFFFF;
+   --bg-light: #f4f8f9;
+ }
+
+* {
+  font-family: montserrat;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: all ease .2s;
+}
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+}
+
+ h2 {
+   text-align: center;
+   font-size: 2.5rem;
+   margin-bottom: 60px;
+   color: var(--text-dark);
+ }
+
+ section {
+   padding: 80px 5%;
+   overflow: hidden;
+   /* Mencegah elemen keluar dari section */
+ }
+
+ /* 1. Bagian Hero (Tidak ada perubahan) */
+ #hero {
+   position: relative;
+   height: 70vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: var(--text-light);
+   background-image: url('https://placehold.co/1920x1080/555/eee?text=Kualitas+Terbaik');
+   background-size: cover;
+   background-position: center;
+   padding: 20px;
+ }
+
+ #hero::before {
+   content: '';
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: linear-gradient(45deg, rgba(135, 206, 235, 0.7), rgba(0, 191, 255, 0.7));
+   z-index: 1;
+ }
+
+ .hero-content {
+   position: relative;
+   z-index: 2;
+   max-width: 800px;
+ }
+
+ .hero-content h1 {
+   font-size: 3.5rem;
+   font-weight: 700;
+   margin-bottom: 20px;
+ }
+
+ .hero-content p {
+   font-size: 1.2rem;
+   font-weight: 400;
+ }
+
+ /* 2. Bagian Sejarah (DESAIN BARU) */
+ #history {
+   background-color: var(--text-light);
+ }
+
+ .history-milestone {
+   display: flex;
+   gap: 50px;
+   align-items: center;
+   margin-bottom: 70px;
+ }
+
+ .history-milestone:last-child {
+   margin-bottom: 0;
+ }
+
+ /* Mengatur layout berselang-seling */
+ .history-milestone:nth-child(even) {
+   flex-direction: row-reverse;
+ }
+
+ .milestone-image {
+   flex: 1;
+   /* Mengambil 50% lebar */
+   min-width: 300px;
+ }
+
+ .milestone-image img {
+   width: 100%;
+   border-radius: 12px;
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+ }
+
+ .milestone-text {
+   flex: 1;
+   /* Mengambil 50% lebar */
+ }
+
+ .milestone-text h3 {
+   font-size: 2rem;
+   color: var(--blue-accent);
+   margin-bottom: 10px;
+ }
+
+ .milestone-text h4 {
+   font-size: 1.3rem;
+   font-weight: 600;
+   margin-bottom: 15px;
+ }
+
+ .milestone-text p {
+   line-height: 1.7;
+   font-size: 1rem;
+ }
+
+
+ /* 3. Bagian Visi & Misi (Tidak ada perubahan) */
+ .vision-mission-container {
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+   flex-wrap: wrap;
+ }
+
+ .card {
+   background: var(--text-light);
+   padding: 40px;
+   border-radius: 10px;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+   flex: 1;
+   min-width: 300px;
+   max-width: 500px;
+ }
+
+ .card h3 {
+   color: var(--blue-accent);
+   font-size: 1.5rem;
+   margin-bottom: 15px;
+ }
+
+ .card ul {
+   list-style-position: inside;
+   padding-left: 5px;
+ }
+
+ .card ul li {
+   margin-bottom: 10px;
+ }
+
+ /* 4. Bagian Kualitas (Tidak ada perubahan) */
+ #quality {
+   background-color: var(--text-light);
+ }
+
+ .quality-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+   gap: 30px;
+ }
+
+ .quality-item {
+   text-align: center;
+   background: #fff;
+   border-radius: 8px;
+   overflow: hidden;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+   transition: transform 0.3s ease;
+ }
+
+ .quality-item:hover {
+   transform: translateY(-10px);
+ }
+
+ .quality-item img {
+   width: 100%;
+   height: 220px;
+   object-fit: cover;
+ }
+
+ .quality-item h3 {
+   margin: 20px 0 10px 0;
+   color: var(--text-dark);
+ }
+
+ .quality-item p {
+   padding: 0 20px 20px 20px;
+   font-size: 0.9rem;
+ }
+
+ /* 5. Bagian Bagan Ukuran (Tidak ada perubahan) */
+ #size-chart {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+ }
+
+ .accordion-toggle {
+   background-color: var(--blue-accent);
+   color: white;
+   cursor: pointer;
+   padding: 18px 30px;
+   width: 100%;
+   max-width: 600px;
+   border: none;
+   text-align: center;
+   outline: none;
+   font-size: 1.2rem;
+   font-weight: 600;
+   border-radius: 8px;
+   transition: background-color 0.3s ease;
+ }
+
+ .accordion-toggle:hover,
+ .accordion-toggle.active {
+   background-color: var(--blue-deep);
+ }
+
+ .accordion-content {
+   padding: 0 18px;
+   background-color: white;
+   max-height: 0;
+   overflow: hidden;
+   transition: max-height 0.3s ease-out;
+   width: 100%;
+   max-width: 600px;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+   border-radius: 0 0 8px 8px;
+ }
+
+ .instruction {
+   margin: 20px 0;
+   text-align: center;
+   font-style: italic;
+ }
+
+ table {
+   width: 100%;
+   border-collapse: collapse;
+   margin-bottom: 20px;
+ }
+
+ th,
+ td {
+   padding: 12px 15px;
+   text-align: center;
+   border: 1px solid #ddd;
+ }
+
+ th {
+   background-color: var(--bg-light);
+   color: var(--blue-accent);
+ }
+
+ /* Penyesuaian untuk Mobile (Responsif) */
+ @media screen and (max-width: 768px) {
+   h2 {
+     font-size: 2rem;
+   }
+
+   .hero-content h1 {
+     font-size: 2.5rem;
+   }
+
+   .hero-content p {
+     font-size: 1rem;
+   }
+
+   /* PERUBAHAN CSS RESPONSIVE UNTUK SEJARAH */
+   .history-milestone,
+   .history-milestone:nth-child(even) {
+     flex-direction: column;
+     /* Semua tumpuk vertikal */
+     gap: 25px;
+     margin-bottom: 50px;
+     text-align: center;
+   }
+ }
+
+.navbar {
+  width: 100%;
+  background-color: rgb(253, 253, 253);
+  padding: 15px 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  z-index: 99;
+  top: 5.5%;
+  transition: top .4s ease;
+
+}
+
+
+.navbar.active {
+  top: 0;
+}
+
+.navbar-bagian-1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 15px;
+}
+
+.navbar-bagian-1 nav a {
+  color: #101010;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 10px 14px;
+
+
+}
+
+.navbar-bagian-1 nav a:hover {
+  background-color: #dddcdc;
+  color: #fff;
+}
+
+.navbar-bagian-2 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.logo {
+  width: 100px;
+  height: -10px;
+  margin: 0;
+}
+
+.menu-halaman {
+  display: flex;
+  gap: 25px;
+
+}
+
+.form {
+  width: 85%;
+  display: flex;
+  flex-direction: row-reverse;
+  border: 2px solid rgba(0, 0, 0, 0.322);
+  border-radius: 5px;
+  padding: 0;
+  align-items: center;
+  margin-right: 5%;
+}
+
+.search {
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 35px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+}
+
+.button-search {
+  border: none;
+  outline: none;
+  width: 40px;
+  height: 35px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+}
+
+.keranjang {
+  padding-left: 20px;
+  padding-right: 15px;
+}
+
+.keranjang i {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  font-weight: bolder;
+
+}
+
+.akun {
+  padding-right: 15px;
+}
+
+.akun i {
+  font-size: 20px;
+  color: rgb(5, 5, 5);
+  font-weight: bolder;
+
+}
+
+.user-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+
+}
+
+/* Tombol untuk Daftar dan Masuk */
+.nav-button {
+  padding: 8px 16px;
+  border: 1px solid #858484;
+  border-radius: 5px;
+  color: black;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+
+}
+
+.nav-button:hover {
+  background-color: #abb1bb;
+  text-decoration: none;
+}
+
+#logout-button {
+  font-size: 30px;
+  color: #333;
+  padding-right: 30px;
+
+}
